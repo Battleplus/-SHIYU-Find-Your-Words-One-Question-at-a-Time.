@@ -1,0 +1,5 @@
+asset_id,scene_title,asset_type,creator,work_title,year,source_url,license,license_url,commercial_use,modification_allowed,required_attribution,download_or_generation_date,model_and_prompt_record,local_source_path,app_asset_path,sha256,review_status,reviewer,review_date,notes
+rainy-bus-stop-01,雨夜公交站,AI_GENERATED_OR_TEAM_OWNED,,,,,,,,,,,,,,,,PENDING,,,
+masterpiece-01,名画一刻,PUBLIC_DOMAIN_ART,,,,,,,,,,,,,,,,PENDING,,,
+backup-scene-01,备用场景,AI_GENERATED_OR_TEAM_OWNED,,,,,,,,,,,,,,,,PENDING,,,
+

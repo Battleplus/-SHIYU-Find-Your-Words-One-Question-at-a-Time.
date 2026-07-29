@@ -1,0 +1,454 @@
+{
+  "schemaVersion": "1.0",
+  "demoId": "demo_rainy_bus_stop_golden_v1",
+  "mode": "FALLBACK_DEMO",
+  "locale": "zh-CN",
+  "promptVersions": {
+    "questionGuide": "question-guide-v1",
+    "clueExtraction": "clue-extraction-v1",
+    "finalFeedback": "final-feedback-v1"
+  },
+  "scene": {
+    "id": "scene_rainy_bus_stop_001",
+    "type": "LIFE_SCENE",
+    "title": "雨夜公交站",
+    "titleVisibilityBeforeRevision": "VISIBLE",
+    "asset": {
+      "uri": "resource://rawfile/scenes/rainy_bus_stop.webp",
+      "altText": "雨夜里，一名撑伞的人站在公交站附近，湿润路面映着灯光。",
+      "placeholderColor": "#26323C",
+      "rightsRecordId": "rights_scene_rainy_bus_stop_001"
+    },
+    "userPrompt": "请用一两句话描述你看到了什么。不要急着写得漂亮。",
+    "estimatedMinutes": 3,
+    "availableDimensions": [
+      "visual",
+      "action",
+      "auditory",
+      "temperature_touch",
+      "emotion",
+      "association_story"
+    ]
+  },
+  "exercise": {
+    "id": "exercise_demo_rainy_001",
+    "state": "COMPLETED",
+    "stateHistory": [
+      {
+        "state": "DRAFTING",
+        "enteredAt": "2026-08-01T09:00:00+08:00"
+      },
+      {
+        "state": "GUIDING",
+        "enteredAt": "2026-08-01T09:00:24+08:00"
+      },
+      {
+        "state": "CLUES_READY",
+        "enteredAt": "2026-08-01T09:02:00+08:00"
+      },
+      {
+        "state": "REVISING",
+        "enteredAt": "2026-08-01T09:02:08+08:00"
+      },
+      {
+        "state": "FEEDBACK_PENDING",
+        "enteredAt": "2026-08-01T09:03:16+08:00"
+      },
+      {
+        "state": "COMPLETED",
+        "enteredAt": "2026-08-01T09:03:36+08:00"
+      }
+    ],
+    "startedAt": "2026-08-01T09:00:00+08:00",
+    "completedAt": "2026-08-01T09:03:36+08:00",
+    "durationSeconds": 216,
+    "initialDraft": {
+      "id": "draft_001",
+      "content": "一个人在雨里等公交。",
+      "submittedAt": "2026-08-01T09:00:24+08:00",
+      "source": "USER_TYPED",
+      "locked": true
+    },
+    "guideRoundCount": 3,
+    "usedFallback": true
+  },
+  "guideRounds": [
+    {
+      "round": 1,
+      "assistant": {
+        "schemaVersion": "1.0",
+        "task": "question_guide",
+        "status": "ok",
+        "requestId": "req_demo_guide_001",
+        "promptVersion": "question-guide-v1",
+        "round": 1,
+        "acknowledgement": "你写到他在“等公交”。",
+        "question": "画面里的哪个动作，让你觉得他已经等了一段时间？",
+        "dimension": "action",
+        "evidenceQuote": "等公交",
+        "readyForRewrite": false,
+        "isFinalRound": false,
+        "safetyStatus": "ok"
+      },
+      "askedAt": "2026-08-01T09:00:27+08:00",
+      "userAnswer": {
+        "id": "answer_01",
+        "content": "他一直看向道路尽头，伞边还在滴水。",
+        "submittedAt": "2026-08-01T09:00:43+08:00",
+        "source": "USER_TYPED"
+      }
+    },
+    {
+      "round": 2,
+      "assistant": {
+        "schemaVersion": "1.0",
+        "task": "question_guide",
+        "status": "ok",
+        "requestId": "req_demo_guide_002",
+        "promptVersion": "question-guide-v1",
+        "round": 2,
+        "acknowledgement": "你补充了看向远处和伞边滴水。",
+        "question": "你写到“伞边还在滴水”，等待时最清楚的一种声音是什么？",
+        "dimension": "auditory",
+        "evidenceQuote": "伞边还在滴水",
+        "readyForRewrite": true,
+        "isFinalRound": false,
+        "safetyStatus": "ok"
+      },
+      "askedAt": "2026-08-01T09:00:46+08:00",
+      "userAnswer": {
+        "id": "answer_02",
+        "content": "偶尔有车压过积水，但不是他要等的那一辆，声音过去以后四周又安静下来。",
+        "submittedAt": "2026-08-01T09:01:07+08:00",
+        "source": "USER_TYPED"
+      }
+    },
+    {
+      "round": 3,
+      "assistant": {
+        "schemaVersion": "1.0",
+        "task": "question_guide",
+        "status": "ok",
+        "requestId": "req_demo_guide_003",
+        "promptVersion": "question-guide-v1",
+        "round": 3,
+        "acknowledgement": "你写到车声过去后“四周又安静下来”。",
+        "question": "你提到“四周又安静下来”，这时身体最直接感到什么温度或触感？",
+        "dimension": "temperature_touch",
+        "evidenceQuote": "四周又安静下来",
+        "readyForRewrite": true,
+        "isFinalRound": true,
+        "safetyStatus": "ok"
+      },
+      "askedAt": "2026-08-01T09:01:10+08:00",
+      "userAnswer": {
+        "id": "answer_03",
+        "content": "风从站棚外斜着吹进来，他握伞柄的手有点发僵。",
+        "submittedAt": "2026-08-01T09:01:32+08:00",
+        "source": "USER_TYPED"
+      }
+    }
+  ],
+  "clues": {
+    "schemaVersion": "1.0",
+    "task": "clue_extraction",
+    "status": "ok",
+    "requestId": "req_demo_clues_001",
+    "promptVersion": "clue-extraction-v1",
+    "generatedAt": "2026-08-01T09:01:35+08:00",
+    "items": [
+      {
+        "id": "clue_action_01",
+        "dimension": "action",
+        "content": "一直看向道路尽头",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_01",
+        "evidenceQuote": "一直看向道路尽头"
+      },
+      {
+        "id": "clue_visual_01",
+        "dimension": "visual",
+        "content": "伞边还在滴水",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_01",
+        "evidenceQuote": "伞边还在滴水"
+      },
+      {
+        "id": "clue_auditory_01",
+        "dimension": "auditory",
+        "content": "偶尔有车压过积水",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_02",
+        "evidenceQuote": "偶尔有车压过积水"
+      },
+      {
+        "id": "clue_story_01",
+        "dimension": "association_story",
+        "content": "不是他要等的那一辆",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_02",
+        "evidenceQuote": "不是他要等的那一辆"
+      },
+      {
+        "id": "clue_auditory_02",
+        "dimension": "auditory",
+        "content": "声音过去以后四周又安静下来",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_02",
+        "evidenceQuote": "声音过去以后四周又安静下来"
+      },
+      {
+        "id": "clue_temperature_01",
+        "dimension": "temperature_touch",
+        "content": "风从站棚外斜着吹进来",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_03",
+        "evidenceQuote": "风从站棚外斜着吹进来"
+      },
+      {
+        "id": "clue_temperature_02",
+        "dimension": "temperature_touch",
+        "content": "握伞柄的手有点发僵",
+        "sourceType": "guide_answer",
+        "sourceId": "answer_03",
+        "evidenceQuote": "握伞柄的手有点发僵"
+      }
+    ],
+    "selectedClueIds": [
+      "clue_action_01",
+      "clue_visual_01",
+      "clue_auditory_01",
+      "clue_story_01",
+      "clue_auditory_02",
+      "clue_temperature_01",
+      "clue_temperature_02"
+    ],
+    "omittedDimensions": [
+      "emotion"
+    ],
+    "summary": "你已经补充了等待的动作、雨水、车声、安静、风和身体触感。",
+    "safetyStatus": "ok",
+    "confirmedAt": "2026-08-01T09:02:00+08:00"
+  },
+  "revision": {
+    "id": "revision_001",
+    "status": "SUBMITTED",
+    "content": "他站在雨里，隔一会儿就望向道路尽头。偶尔有车压过积水，声音由远而近，又很快消失，却始终不是他等的那一辆。风从站棚外斜着吹进来，他握着伞柄的手有些发僵，水还在从伞边一滴滴落下。声音散去后，四周重新安静下来，像是这段等待又被拉长了一点。",
+    "submittedAt": "2026-08-01T09:03:16+08:00",
+    "source": "USER_TYPED",
+    "selectedClueIds": [
+      "clue_action_01",
+      "clue_visual_01",
+      "clue_auditory_01",
+      "clue_story_01",
+      "clue_auditory_02",
+      "clue_temperature_01",
+      "clue_temperature_02"
+    ],
+    "comparisonHighlights": [
+      {
+        "dimension": "action",
+        "text": "隔一会儿就望向道路尽头"
+      },
+      {
+        "dimension": "auditory",
+        "text": "偶尔有车压过积水"
+      },
+      {
+        "dimension": "association_story",
+        "text": "却始终不是他等的那一辆"
+      },
+      {
+        "dimension": "temperature_touch",
+        "text": "手有些发僵"
+      }
+    ]
+  },
+  "feedback": {
+    "schemaVersion": "1.0",
+    "task": "final_feedback",
+    "status": "ok",
+    "requestId": "req_demo_feedback_001",
+    "promptVersion": "final-feedback-v1",
+    "headline": "等待从结论变成了过程",
+    "overallObservation": "初稿只说“等公交”，二稿用“望向道路尽头”、车声消失和手发僵，让等待变得可见、可听、可感。",
+    "dimensions": [
+      {
+        "dimension": "observation_detail",
+        "label": "观察细节",
+        "change": "clear_growth",
+        "beforeEvidence": [
+          "一个人在雨里等公交"
+        ],
+        "afterEvidence": [
+          "隔一会儿就望向道路尽头",
+          "水还在从伞边一滴滴落下"
+        ],
+        "feedback": "初稿是整体概括，二稿加入反复望向远处和伞边滴水，等待有了可定位的动作与细节。",
+        "nextStep": "下次可再比较一个远近、明暗或位置变化。"
+      },
+      {
+        "dimension": "sensory_use",
+        "label": "感官使用",
+        "change": "clear_growth",
+        "beforeEvidence": [
+          "雨里"
+        ],
+        "afterEvidence": [
+          "偶尔有车压过积水",
+          "手有些发僵"
+        ],
+        "feedback": "二稿新增了车轮压水的声音和手发僵的触感，场景从看见雨扩展到听见与感到。",
+        "nextStep": "下一次只选择一种最突出的声音或触感继续观察。"
+      },
+      {
+        "dimension": "emotion_precision",
+        "label": "情绪准确度",
+        "change": "emerging",
+        "beforeEvidence": [
+          "等公交"
+        ],
+        "afterEvidence": [
+          "这段等待又被拉长了一点"
+        ],
+        "feedback": "二稿没有直接给情绪贴标签，而是用等待被拉长表现感受；方向清楚，但仍较含蓄。",
+        "nextStep": "可继续寻找一个能支持这种感受的身体反应。"
+      },
+      {
+        "dimension": "language_variety",
+        "label": "语言丰富度",
+        "change": "clear_growth",
+        "beforeEvidence": [
+          "一个人在雨里等公交"
+        ],
+        "afterEvidence": [
+          "声音由远而近，又很快消失",
+          "四周重新安静下来"
+        ],
+        "feedback": "二稿用声音的远近与消失展开过程，动词和句式比初稿的单句陈述更具体。",
+        "nextStep": "修改时检查是否有一个动词还能换得更准确。"
+      },
+      {
+        "dimension": "scene_narrative",
+        "label": "画面与叙事感",
+        "change": "clear_growth",
+        "beforeEvidence": [
+          "等公交"
+        ],
+        "afterEvidence": [
+          "却始终不是他等的那一辆",
+          "声音散去后"
+        ],
+        "feedback": "车辆靠近、落空、声音散去形成前后变化，等待不再只是静止状态。",
+        "nextStep": "下次可以关注画面前后发生的一次小变化。"
+      }
+    ],
+    "nextPracticeSuggestion": "下次练习只挑一个声音，写清它出现前后场景怎样变化。",
+    "safetyStatus": "ok",
+    "generatedAt": "2026-08-01T09:03:32+08:00"
+  },
+  "journalEntry": {
+    "id": "journal_demo_001",
+    "exerciseId": "exercise_demo_rainy_001",
+    "sceneId": "scene_rainy_bus_stop_001",
+    "savedAt": "2026-08-01T09:03:36+08:00",
+    "dateLabel": "8月1日",
+    "title": "雨夜公交站",
+    "initialDraft": "一个人在雨里等公交。",
+    "revision": "他站在雨里，隔一会儿就望向道路尽头。偶尔有车压过积水，声音由远而近，又很快消失，却始终不是他等的那一辆。风从站棚外斜着吹进来，他握着伞柄的手有些发僵，水还在从伞边一滴滴落下。声音散去后，四周重新安静下来，像是这段等待又被拉长了一点。",
+    "durationSeconds": 216,
+    "guideRoundCount": 3,
+    "dimensionChanges": [
+      {
+        "dimension": "observation_detail",
+        "change": "clear_growth"
+      },
+      {
+        "dimension": "sensory_use",
+        "change": "clear_growth"
+      },
+      {
+        "dimension": "emotion_precision",
+        "change": "emerging"
+      },
+      {
+        "dimension": "language_variety",
+        "change": "clear_growth"
+      },
+      {
+        "dimension": "scene_narrative",
+        "change": "clear_growth"
+      }
+    ],
+    "unlockedExpressionCards": [],
+    "streakAfterSave": 1
+  },
+  "uiSequence": [
+    {
+      "step": 1,
+      "screen": "SCENE_OBSERVATION",
+      "dataPointer": "/scene"
+    },
+    {
+      "step": 2,
+      "screen": "INITIAL_DRAFT",
+      "dataPointer": "/exercise/initialDraft"
+    },
+    {
+      "step": 3,
+      "screen": "AI_GUIDE",
+      "dataPointer": "/guideRounds"
+    },
+    {
+      "step": 4,
+      "screen": "CLUE_SELECTION",
+      "dataPointer": "/clues"
+    },
+    {
+      "step": 5,
+      "screen": "REVISION_EDITOR",
+      "dataPointer": "/revision"
+    },
+    {
+      "step": 6,
+      "screen": "BEFORE_AFTER_COMPARISON",
+      "dataPointer": "/revision/comparisonHighlights"
+    },
+    {
+      "step": 7,
+      "screen": "FIVE_DIMENSION_FEEDBACK",
+      "dataPointer": "/feedback"
+    },
+    {
+      "step": 8,
+      "screen": "GROWTH_JOURNAL",
+      "dataPointer": "/journalEntry"
+    }
+  ],
+  "fallback": {
+    "displayLabel": "演示模式",
+    "disclosureRequired": true,
+    "source": "BUNDLED_GOLDEN_FIXTURE",
+    "onlineRetryLimit": 1,
+    "onlineSoftTimeoutMs": 4000,
+    "onlineHardTimeoutMs": 8000,
+    "triggerCodes": [
+      "NETWORK_UNAVAILABLE",
+      "MODEL_TIMEOUT",
+      "INVALID_JSON",
+      "SCHEMA_VALIDATION_FAILED",
+      "SEMANTIC_VALIDATION_FAILED",
+      "MODEL_OUTPUT_OVERRUN"
+    ],
+    "preserveUserInput": true
+  },
+  "integrityChecks": {
+    "preRevisionFullSampleProvided": false,
+    "everyGuideTurnHasOneQuestion": true,
+    "guideRoundCountWithinLimit": true,
+    "allCluesTraceToUserText": true,
+    "allFeedbackEvidenceTraceToDraftOrRevision": true,
+    "containsMechanicalTotalScore": false,
+    "modeDisclosedToUser": true
+  }
+}

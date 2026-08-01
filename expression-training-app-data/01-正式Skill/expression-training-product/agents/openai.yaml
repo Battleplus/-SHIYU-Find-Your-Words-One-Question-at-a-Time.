@@ -1,0 +1,4 @@
+interface:
+  display_name: "青年表达训练产品设计"
+  short_description: "为大学生及初入职场青年构建系统化表达训练与AI教练产品"
+  default_prompt: "使用 $expression-training-product 设计一套面向大学生或初入职场青年的表达训练功能。"

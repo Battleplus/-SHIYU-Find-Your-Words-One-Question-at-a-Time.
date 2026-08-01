@@ -1,0 +1,4 @@
+interface:
+  display_name: "表达训练小程序前端风格"
+  short_description: "为表达训练小程序提供UI、布局、组件和分类架构规范"
+  default_prompt: "使用 $expression-training-frontend 设计一个表达训练小程序页面，遵循浅色内容壳层与深色专注训练壳层。"
